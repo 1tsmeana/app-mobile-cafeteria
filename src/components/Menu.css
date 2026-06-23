@@ -1,0 +1,102 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  z-index: 9999;
+
+  display: flex;
+  justify-content: flex-start;
+}
+
+.menuDrawer {
+  width: 78%;
+  max-width: 320px;
+  height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  background: #6b3200;
+  color: white;
+
+   animation: abrirMenu 0.25s ease;
+
+  }
+
+.menuDrawer::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+@keyframes abrirMenu {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+.menuHeader {
+  padding: 48px 24px 28px;
+}
+
+.menuHeader h2 {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.menuHeader p {
+  color: #c78a45;
+  font-size: 13px;
+}
+
+.menuSection {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding: 24px 28px;
+}
+
+.menuSection h3 {
+  color: #c78a45;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  margin-bottom: 26px;
+
+  cursor: pointer;
+}
+
+.menuItem span {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.menuLogout {
+  border-top: 1px solid rgba(255,255,255,0.1);
+
+  padding: 28px;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  cursor: pointer;
+}
+
+.menuLogout span {
+  font-size: 16px;
+  font-weight: 500;
+}

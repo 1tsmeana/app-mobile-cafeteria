@@ -1,0 +1,269 @@
+.carrinhoOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  background: rgba(0, 0, 0, 0.48);
+}
+
+.carrinhoPainel {
+  width: 360px;
+  max-height: 82vh;
+  overflow-y: auto;
+  background: #f8f6f0;
+  border-radius: 20px 20px 0 0;
+  padding: 22px 22px 24px;
+  box-sizing: border-box;
+  box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.carrinhoTopo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.carrinhoLegenda {
+  display: block;
+  color: #9b7b47;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.carrinhoTitulo {
+  margin: 4px 0 0;
+  color: #4a2a16;
+  font-size: 24px;
+  line-height: 1.15;
+}
+
+.carrinhoIconButton,
+.quantidadeBotao,
+.itemQuantidade button,
+.removerItem {
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carrinhoIconButton {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 50%;
+  color: #5a2500;
+  background: #eadfca;
+}
+
+.produtoSelecionado {
+  display: flex;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.12);
+}
+
+.produtoSelecionadoImagem {
+  width: 84px;
+  height: 84px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.produtoSelecionadoNome,
+.itemNome {
+  margin: 0;
+  color: #4a2a16;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.produtoSelecionadoDescricao {
+  margin: 6px 0;
+  color: #7a644f;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.produtoSelecionadoPreco,
+.itemPreco {
+  color: #5a2500;
+  font-size: 13px;
+}
+
+.quantidadeBox,
+.carrinhoResumoLinha,
+.carrinhoTotal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #4a2a16;
+}
+
+.quantidadeBox {
+  margin-top: 18px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.quantidadeControle {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.quantidadeBotao {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: #fff;
+  background: #5a2500;
+}
+
+.carrinhoResumoLinha {
+  margin: 20px 0;
+  padding-top: 16px;
+  border-top: 1px solid #e7dcc7;
+  font-size: 15px;
+}
+
+.carrinhoBotaoPrimario,
+.carrinhoBotaoSecundario {
+  width: 100%;
+  height: 48px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.carrinhoBotaoPrimario {
+  border: none;
+  color: #fff;
+  background: #5a2500;
+}
+
+.carrinhoBotaoSecundario {
+  margin-top: 10px;
+  border: 1px solid #5a2500;
+  color: #5a2500;
+  background: transparent;
+}
+
+.listaCarrinho {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.itemCarrinho {
+  display: grid;
+  grid-template-columns: 58px 1fr auto;
+  gap: 10px;
+  align-items: center;
+  padding: 8px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.1);
+}
+
+.itemImagem {
+  width: 58px;
+  height: 58px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.itemInfo {
+  min-width: 0;
+}
+
+.itemAcoes {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.itemQuantidade {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #4a2a16;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.itemQuantidade button {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  color: #fff;
+  background: #5a2500;
+}
+
+.removerItem {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  color: #5a2500;
+  background: #eadfca;
+}
+
+.retiradaBox {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 18px 0 0;
+  padding: 13px 14px;
+  border-radius: 8px;
+  color: #4a2a16;
+  background: #eadfca;
+  font-size: 13px;
+}
+
+.retiradaBox span {
+  color: #71543d;
+}
+
+.carrinhoTotal {
+  margin: 18px 0;
+  padding-top: 16px;
+  border-top: 1px solid #d9ccb7;
+  font-size: 17px;
+}
+
+.carrinhoVazio,
+.pedidoConfirmado {
+  display: flex;
+  min-height: 245px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #5a2500;
+}
+
+.carrinhoVazio h3,
+.pedidoConfirmado h3 {
+  margin: 14px 0 8px;
+  color: #4a2a16;
+}
+
+.carrinhoVazio p,
+.pedidoConfirmado p {
+  margin: 0 0 20px;
+  color: #71543d;
+  font-size: 14px;
+  line-height: 1.45;
+}

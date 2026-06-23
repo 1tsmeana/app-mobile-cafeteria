@@ -1,0 +1,223 @@
+.contatoPage {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  background: #2a2a2a;
+}
+
+.contatoContainer {
+  width: 360px;
+  min-height: 100vh;
+  background: #f8f6f0;
+  color: #4a2a16;
+}
+
+.contatoTopo {
+  min-height: 285px;
+  padding: 28px 24px 26px;
+  box-sizing: border-box;
+  position: relative;
+  background: #5a2500;
+  color: #fff;
+}
+
+.contatoVoltar {
+  position: absolute;
+  top: 34px;
+  left: 24px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  color: #5a2500;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.contatoLogo {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.contatoCabecalhoTexto {
+  margin-top: 44px;
+}
+
+.contatoCabecalhoTexto span {
+  display: block;
+  color: #c78a45;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.contatoCabecalhoTexto h1 {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 38px;
+  line-height: 1.05;
+  font-weight: 600;
+}
+
+.contatoCabecalhoTexto p {
+  margin: 12px 0 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.contatoConteudo {
+  padding: 20px 20px 30px;
+}
+
+.contatoAviso {
+  margin-bottom: 16px;
+  padding: 12px 13px;
+  border-radius: 8px;
+  background: #fff9e6;
+  border: 1px solid #d8bf8c;
+  color: #4a2912;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.contatoCards {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.contatoCard {
+  min-height: 74px;
+  padding: 14px;
+  border-radius: 8px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #5a2500;
+  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.1);
+}
+
+.contatoCard div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contatoCard strong {
+  font-size: 13px;
+}
+
+.contatoCard span {
+  color: #71543d;
+  font-size: 13px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.contatoFormularioBox {
+  background: #fff;
+  border-radius: 8px;
+  padding: 18px 16px;
+  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.1);
+}
+
+.contatoSecaoTitulo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 16px;
+  color: #5a2500;
+}
+
+.contatoSecaoTitulo h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.contatoForm {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.contatoCampo {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.contatoCampo span {
+  color: #71543d;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.contatoCampo div {
+  min-height: 48px;
+  border-radius: 8px;
+  background: #f1ede4;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  color: #6b3200;
+}
+
+.contatoCampo input,
+.contatoCampo textarea {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  color: #4a2a16;
+  background: transparent;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.contatoCampo textarea {
+  resize: none;
+  padding: 14px 0;
+}
+
+.contatoCampo .contatoTextareaBox {
+  align-items: flex-start;
+}
+
+.contatoCampo .contatoTextareaBox svg {
+  margin-top: 14px;
+  flex: 0 0 auto;
+}
+
+.contatoBotao {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  background: #5a2500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
