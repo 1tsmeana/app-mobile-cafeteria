@@ -71,8 +71,6 @@ Todos os dados são armazenados localmente utilizando o LocalStorage do navegado
 
 * Área destinada ao suporte e esclarecimento de dúvidas dos usuários
 
----
-
 ## 🛠️ Tecnologias Utilizadas
 
 * React
