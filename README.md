@@ -1,12 +1,12 @@
 # ☕ Luma Coffee
 
-## 📖 Sobre o Projeto
+## Sobre o Projeto
 
 O **Luma Coffee** é uma aplicação web desenvolvida com React que simula a experiência digital de uma cafeteria moderna, permitindo que clientes visualizem produtos, realizem pedidos, reservem mesas e acompanhem seu histórico de consumo de forma simples e intuitiva.
 
 O projeto foi desenvolvido com foco em usabilidade, organização da interface e experiência do usuário em dispositivos móveis, oferecendo uma navegação fluida entre as principais funcionalidades de uma cafeteria.
 
-## ✨ Sobre o Sistema
+## Sobre o Sistema
 
 A aplicação foi projetada para centralizar os serviços oferecidos pela cafeteria em um único ambiente digital.
 
@@ -14,7 +14,7 @@ Os usuários podem acessar o cardápio, adicionar produtos ao carrinho, finaliza
 
 Todos os dados são armazenados localmente utilizando o LocalStorage do navegador, permitindo a simulação de uma aplicação completa sem a necessidade de um servidor backend.
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
 ### 🔐 Autenticação
 
@@ -71,7 +71,7 @@ Todos os dados são armazenados localmente utilizando o LocalStorage do navegado
 
 * Área destinada ao suporte e esclarecimento de dúvidas dos usuários
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * React
 * Vite
@@ -82,7 +82,7 @@ Todos os dados são armazenados localmente utilizando o LocalStorage do navegado
 * CSS3
 * LocalStorage
 
-## 🎨 Principais Recursos
+## Principais Recursos
 
 * Interface responsiva para dispositivos móveis
 * Navegação entre páginas utilizando React Router
@@ -90,7 +90,7 @@ Todos os dados são armazenados localmente utilizando o LocalStorage do navegado
 * Armazenamento local de dados com LocalStorage
 * Design moderno inspirado em aplicativos de cafeterias
 
-## 🎓 Objetivo do Projeto
+## Objetivo do Projeto
 
 Este projeto foi desenvolvido com o objetivo de praticar conceitos relacionados a:
 
